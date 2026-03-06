@@ -1,0 +1,7 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#101522"/>
+  <path d="M200 200L400 300L600 200L700 500L500 700L300 600L200 200Z" stroke="#D4AF37" stroke-width="2" stroke-dasharray="10 10" opacity="0.3"/>
+  <path d="M450 450C450 400 500 350 500 300C500 272.386 477.614 250 450 250C422.386 250 400 272.386 400 300C400 350 450 400 450 450Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="450" cy="300" r="20" fill="#101522"/>
+  <rect x="250" y="750" width="400" height="4" rx="2" fill="#D4AF37" opacity="0.4"/>
+</svg>
